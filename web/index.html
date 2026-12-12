@@ -1,0 +1,137 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SeatDesk</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navigation" aria-label="Main navigation">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span>SeatDesk</span>
+        </a>
+        <div class="nav-links">
+          <a href="#search">Search trips</a>
+          <a href="#account">Login / Register</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">INTERCITY TRAVEL, MADE SIMPLE</p>
+          <h1 id="hero-heading">Your next journey starts here.</h1>
+          <p class="hero-description">
+            Find your route, compare fares, and reserve your seat with SeatDesk.
+          </p>
+          <a class="hero-link" href="#search">Find your trip</a>
+        </div>
+        <div class="hero-card" aria-label="SeatDesk travel benefits">
+          <p class="hero-card-label">Plan with confidence</p>
+          <p class="hero-card-title">A better way to get there.</p>
+          <p class="hero-card-copy">
+            Search available trips and book your seat in a few simple steps.
+          </p>
+        </div>
+      </section>
+
+      <section id="account" class="account-grid" aria-label="Passenger account">
+        <section class="panel account-panel" aria-labelledby="register-heading">
+          <p class="panel-kicker">NEW TO SEATDESK?</p>
+          <h2 id="register-heading">Create your account</h2>
+          <p class="panel-description">
+            Register to make booking your next trip easier.
+          </p>
+          <form id="register-form">
+            <div class="field">
+              <label for="register-full-name">Full Name</label>
+              <input id="register-full-name" name="full_name" type="text" required>
+            </div>
+
+            <div class="field">
+              <label for="register-email">Email</label>
+              <input id="register-email" name="email" type="email" required>
+            </div>
+
+            <div class="field">
+              <label for="register-password">Password</label>
+              <input id="register-password" name="password" type="password" required>
+            </div>
+
+            <button type="submit">Register</button>
+          </form>
+        </section>
+
+        <section class="panel account-panel" aria-labelledby="login-heading">
+          <p class="panel-kicker">WELCOME BACK</p>
+          <h2 id="login-heading">Log in</h2>
+          <p class="panel-description">
+            Log in to continue to your SeatDesk account.
+          </p>
+          <form id="login-form">
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required>
+            </div>
+
+            <div class="field">
+              <label for="password">Password</label>
+              <input id="password" name="password" type="password" required>
+            </div>
+
+            <button type="submit">Log in</button>
+          </form>
+        </section>
+      </section>
+
+      <div class="auth-feedback">
+        <p id="auth-status" role="status" aria-live="polite">
+          You are not logged in.
+        </p>
+
+        <button id="logout-button" type="button" hidden>
+          Logout
+        </button>
+      </div>
+
+      <p id="message" role="status" aria-live="polite"></p>
+
+      <section id="search" class="panel search-panel" aria-labelledby="search-heading">
+        <p class="panel-kicker">YOUR JOURNEY</p>
+        <h2 id="search-heading">Find a trip</h2>
+        <p class="panel-description">
+          Choose your route and set a maximum fare to explore available trips.
+        </p>
+        <form id="search-form">
+          <div class="field">
+            <label for="origin">Origin</label>
+            <input id="origin" name="origin" type="text">
+          </div>
+
+          <div class="field">
+            <label for="destination">Destination</label>
+            <input id="destination" name="destination" type="text">
+          </div>
+
+          <div class="field">
+            <label for="max-fare">Maximum fare (INR)</label>
+            <input id="max-fare" name="max_fare" type="text" inputmode="numeric">
+          </div>
+
+          <button type="submit">Search</button>
+        </form>
+
+        <p id="trip-count" aria-live="polite"></p>
+        <div id="trip-list" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
