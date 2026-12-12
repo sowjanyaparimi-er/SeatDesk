@@ -174,8 +174,8 @@ The seed-loading script completed successfully with the expected record counts:
 ### Database and report verification
 
 - R2: AC Seater – INR 67,750; AC Sleeper – INR 70,000.
-- R3: Identified trips without bookings using a LEFT JOIN and HAVING condition.
-- R4: Identified the held bookings from the seeded dataset.
+- R3: Identified 4 trips without bookings (trip IDs: 13, 17, 20, 50) out of 50 trips. The remaining 46 trips have bookings. Used a LEFT JOIN and HAVING condition.
+- R4: Identified 12 held bookings from the seeded dataset. Booking IDs: 8, 11, 14, 25, 28, 58, 63, 78, 104, 105, 106, 107.
 - R5: 90 charge entries totalling INR 195,670 and 12 refund entries totalling INR 12,965.
 
 ### Automated tests
