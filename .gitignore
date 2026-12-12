@@ -1,0 +1,25 @@
+# Environment secrets
+.env
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# SQLite database
+*.db
+*.sqlite
+*.sqlite3
+
+# Application logs
+notifications.log
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+seed.json
+.pytest_cache/
